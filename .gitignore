@@ -1,3 +1,36 @@
-/.venv
-/.venv-1
-/.venv-2
+# Environments
+.venv/
+.venv*/
+.env
+env/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dataset (thousands of files)
+logistics/
+logistics.zip
+*.jpg
+*.txt
+
+# Model Files (large weights)
+*.weights
+*.clg
+*.zip
+yolo_model_1/
+yolo_model_2/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Keep analysis output csv/png/json
+!analysis/cache/*.csv
+!analysis/cache/*.png
+!analysis/cache/*.json
